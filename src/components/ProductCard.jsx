@@ -19,16 +19,22 @@ export default function ProductCard({ product }) {
         <p className="mt-3 flex-1 text-sm leading-relaxed text-ink/65">
           {copy.description}
         </p>
-        <dl className="mt-4 grid grid-cols-2 gap-2 text-xs text-ink/55">
-          <div>
-            <dt className="font-semibold uppercase tracking-[0.12em]">Materiale</dt>
-            <dd className="mt-0.5 text-ink/75">{product.material}</dd>
-          </div>
-          <div>
-            <dt className="font-semibold uppercase tracking-[0.12em]">Normativa</dt>
-            <dd className="mt-0.5 text-ink/75">{product.norm}</dd>
-          </div>
-        </dl>
+        {(product.material || product.norm) && (
+          <dl className="mt-4 grid grid-cols-2 gap-2 text-xs text-ink/55">
+            {product.material ? (
+              <div>
+                <dt className="font-semibold uppercase tracking-[0.12em]">Materiale</dt>
+                <dd className="mt-0.5 text-ink/75">{product.material}</dd>
+              </div>
+            ) : null}
+            {product.norm ? (
+              <div>
+                <dt className="font-semibold uppercase tracking-[0.12em]">Normativa</dt>
+                <dd className="mt-0.5 text-ink/75">{product.norm}</dd>
+              </div>
+            ) : null}
+          </dl>
+        )}
         {product.tags.length > 0 && (
           <ul className="mt-4 flex flex-wrap gap-1.5">
             {product.tags.map((tag) => (

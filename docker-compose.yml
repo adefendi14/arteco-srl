@@ -1,0 +1,12 @@
+name: arteco
+
+services:
+  web:
+    build:
+      context: .
+      args:
+        VITE_WEB3FORMS_ACCESS_KEY: ${VITE_WEB3FORMS_ACCESS_KEY:-}
+    container_name: arteco-web
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3004:80"

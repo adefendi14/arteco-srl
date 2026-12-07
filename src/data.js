@@ -151,10 +151,14 @@ export const productCategories = [
       { name: 'Materiali', description: 'A403 WP304/L–316/L, A234 WPB, serie 3000–9000.' },
     ],
     specs: [
-      { label: 'Materiali', value: 'Inox WP304/L–316/L · WPB · forgiati carbonio/inox' },
+      {
+        label: 'Materiali',
+        value:
+          'AISI 316 · AISI 304 · A105 · LF2 · WPB · WPL6 · Alloy 600 · Monel 400 · HC276 · HCB2 · PVC · PVDF',
+      },
       { label: 'Range DN', value: 'Da ½" a 24"' },
       { label: 'Pressione', value: 'Schedula 10–160 · serie forgiate 3000 / 6000 / 9000' },
-      { label: 'Normative', value: 'ASME B16.9 · serie 3000 / 6000 / 9000' },
+      { label: 'Normative', value: 'Standard europei (EN) e americani (ASME/ANSI)' },
       { label: 'Documentazione', value: '3.1 / PED su richiesta' },
     ],
   },
@@ -168,13 +172,16 @@ export const productCategories = [
       { name: 'A sfera (ball)', description: 'Monoblocco, split body, tre pezzi, wafer e trunnion.' },
       { name: 'A farfalla (butterfly)', description: 'Wafer e lug, tenuta elastomero o PTFE.' },
       { name: 'Di ritegno (check)', description: 'A battente, wafer e verticali a sfera.' },
-      { name: 'A globo (globe)', description: 'Regolazione e intercettazione, anche socket weld.' },
+      {
+        name: 'A globo (globe)',
+        description: 'Regolazione e intercettazione, flangiate · SW · BW · filettate.',
+      },
     ],
     specs: [
-      { label: 'Materiali', value: 'AISI 316 · carbonio · ghisa · duplex · PTFE' },
-      { label: 'Range DN', value: 'Su distinta, per tipologia (sfera, farfalla, maschio, ritegno, globo)' },
+      { label: 'Materiali', value: 'CF8M · CF8 · A105 · WCB · ghisa · duplex · PTFE' },
+      { label: 'Range DN', value: '½" – 24"' },
       { label: 'Pressione', value: 'ANSI 150–600 · PN10–100, altri rating su specifica' },
-      { label: 'Normative', value: 'ANSI / PN · PED · attuazione ISO 5211 dove applicabile' },
+      { label: 'Normative', value: 'Standard europei (EN) e americani (ASME/ANSI)' },
       { label: 'Documentazione', value: 'PED / collaudi INAIL sul service PSV' },
     ],
   },
@@ -183,16 +190,26 @@ export const productCategories = [
     label: 'Accessori',
     href: '/prodotti/accessori',
     excerpt: 'Attacchi LAS, paddle blind e componenti di linea.',
+    hideSubtypesTitle: true,
     subtypes: [
-      { name: 'Serie standard', description: 'Camlock AISI 316, flangiati e portagomma.' },
-      { name: 'Su specifica', description: 'Paddle blind, stub end e pezzi a disegno.' },
-      { name: 'Materiali', description: 'Principalmente AISI 316 e acciai da officina.' },
+      {
+        name: 'Serie standard',
+        description:
+          'Guarnizioni, tiranti, dischi reversibili, attacchi camlock LAS, scaricatori di condensa, compensatori di dilatazione, raccorderia e valvole CLAMP, spie visive',
+      },
+      { name: 'Su specifica', description: 'Flow-limiting disc, stub end e pezzi a disegno.' },
+      {
+        name: 'Materiali',
+        description: 'AISI 316 · AISI 304 · A105 · Alloy 800 · Monel 400 · HC276 · HCB2 · PVDF',
+      },
     ],
     specs: [
-      { label: 'Materiali', value: 'AISI 316 · acciaio a disegno' },
-      { label: 'Range DN', value: 'Su distinta' },
-      { label: 'Pressione', value: 'Secondo componente e distinta (LAS, paddle blind, Camlock)' },
-      { label: 'Normative', value: 'Camlock / a disegno' },
+      {
+        label: 'Materiali',
+        value: 'AISI 316 · AISI 304 · A105 · Alloy 800 · Monel 400 · HC276 · HCB2 · PVDF',
+      },
+      { label: 'Range DN', value: '¼" – 12"' },
+      { label: 'Normative', value: 'Standard europei (EN) e americani (ASME/ANSI)' },
       { label: 'Documentazione', value: 'Su richiesta' },
     ],
   },
@@ -278,48 +295,56 @@ export const products = [
   {
     id: 'raccordi-bw-inox',
     category: 'raccordi',
-    material: 'ASTM A403 WP304/L · 316/L',
-    norm: 'ASME B16.9',
+    material: '',
+    norm: '',
     tags: [],
     image: 'images/products/raccordi.jpg',
   },
   {
     id: 'raccordi-curve',
     category: 'raccordi',
-    material: 'Inox e WPB',
-    norm: 'ASME B16.9 · LR/SR',
+    material: '',
+    norm: '',
     tags: [],
     image: 'images/products/raccordi-curve.jpg',
   },
   {
     id: 'raccordi-tee',
     category: 'raccordi',
-    material: 'Inox e WPB',
-    norm: 'ASME B16.9',
+    material: '',
+    norm: '',
     tags: [],
     image: 'images/products/raccordi-tee.jpg',
   },
   {
     id: 'raccordi-wpb',
     category: 'raccordi',
-    material: 'ASTM A234 WPB',
-    norm: 'ASME B16.9',
+    material: '',
+    norm: '',
     tags: [],
     image: 'images/products/raccordi-wpb-group.jpg',
   },
   {
     id: 'raccordi-forged',
     category: 'raccordi',
-    material: 'Carbonio e inox',
-    norm: 'Serie 3000 / 6000 / 9000',
+    material: '',
+    norm: '',
     tags: [],
     image: 'images/products/raccordi-3000.jpg',
   },
   {
+    id: 'raccordi-ghisa-zincata',
+    category: 'raccordi',
+    material: '',
+    norm: '',
+    tags: [],
+    image: '',
+  },
+  {
     id: 'valvola-sfera',
     category: 'valvole',
-    material: 'AISI 316 · carbonio',
-    norm: 'ANSI / PN',
+    material: 'Acciaio inox · acciaio carbonio',
+    norm: 'ANSI 150–600 · PN10–100',
     tags: ['PED'],
     image: 'images/products/valvola-sfera.jpg',
   },
@@ -334,7 +359,7 @@ export const products = [
   {
     id: 'valvola-maschio',
     category: 'valvole',
-    material: 'Ghisa · inox · duplex',
+    material: 'WCB · ghisa · inox · duplex · PTFE lined',
     norm: 'ANSI 150–600 · PN10–100',
     tags: [],
     image: 'images/products/valvola-maschio.jpg',
@@ -342,15 +367,15 @@ export const products = [
   {
     id: 'valvola-ritegno',
     category: 'valvole',
-    material: 'Acciaio inox',
-    norm: 'Battente / wafer',
+    material: 'Acciaio inox / LF2 / ottone',
+    norm: 'Battente / wafer / ball e rivestite',
     tags: [],
     image: 'images/products/valvola-ritegno.jpg',
   },
   {
     id: 'valvola-slide',
     category: 'valvole',
-    material: 'Acciaio',
+    material: 'Acciaio inox',
     norm: 'Su specifica',
     tags: [],
     image: 'images/products/valvola-slide.jpg',
@@ -366,8 +391,8 @@ export const products = [
   {
     id: 'valvola-globo',
     category: 'valvole',
-    material: 'Acciaio inox',
-    norm: 'SW / flangiata',
+    material: 'Acciaio inox · acciaio carbonio',
+    norm: 'SW / flangiata / BW',
     tags: [],
     image: 'images/products/valvola-globo.jpg',
   },
@@ -449,19 +474,18 @@ export const productCopy = {
   'raccordi-curve': {
     name: 'Curve 45° / 90° / 180°',
     description:
-      'Curve long radius e short radius in acciaio inox e carbonio WPB, per variazioni di direzione su linee di processo.',
+      'Curve long radius e short radius, a rullare R=5, R=10 DN e a disegno.',
     placeholder: 'Curve',
   },
   'raccordi-tee': {
     name: 'Pezzi a tee',
-    description:
-      'Tee di derivazione in inox e WPB per ramificazioni e by-pass. Disponibili anche riduzioni concentriche ed eccentriche.',
+    description: 'Tee di derivazione in inox e WPB, da stock.',
     placeholder: 'Tee',
   },
   'raccordi-wpb': {
     name: 'Raccordi BW in carbonio WPB',
     description:
-      'Curve, tee, riduzioni e cap in ASTM A234 WPB. Su produzione anche WPHY52, WPL6 e acciai legati WP5–WP91.',
+      'Curve, tee, riduzioni e cap in ASTM A234 WPB. Disponibili anche WPL6 e acciai legati WP5–WP91.',
     placeholder: 'Raccordi WPB',
   },
   'raccordi-forged': {
@@ -469,6 +493,11 @@ export const productCopy = {
     description:
       'Serie 3000, 6000 e 9000 con estremità NPT, SW e GAS, in acciaio al carbonio, inox e leghe speciali su richiesta.',
     placeholder: 'Raccordi forgiati',
+  },
+  'raccordi-ghisa-zincata': {
+    name: 'Raccordi ghisa zincata',
+    description: 'Filettati GAS. Da stock magazzino.',
+    placeholder: 'Raccordi ghisa zincata',
   },
   'valvola-sfera': {
     name: 'Valvole a sfera',
@@ -503,7 +532,7 @@ export const productCopy = {
   'valvola-gate': {
     name: 'Valvole a saracinesca',
     description:
-      'Gate valve flangiate per apertura/chiusura su piping industriale, in ghisa e acciaio.',
+      'Gate valve flangiate: corpo piatto, corpo ovale, tenuta metallo o cuneo gommato.',
     placeholder: 'Valvola gate',
   },
   'valvola-globo': {
