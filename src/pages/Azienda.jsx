@@ -15,14 +15,10 @@ export default function Azienda() {
 
   return (
     <>
-      <section className="bg-cream">
-        <div className="mx-auto max-w-6xl px-5 py-10 md:px-8 md:py-20">
-          <SectionHeader kicker={content.kicker} title={content.title} />
-        </div>
-      </section>
-
       <section className="bg-sand/70">
-        <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-12 md:px-8 md:py-20 lg:grid-cols-2 lg:gap-16">
+        <div className="mx-auto max-w-6xl px-5 py-12 md:px-8 md:py-20">
+          <SectionHeader kicker={content.kicker} title={content.title} />
+          <div className="mt-10 grid items-center gap-10 lg:mt-14 lg:grid-cols-2 lg:gap-16">
           <Placeholder
             label={content.imageAlt}
             src={content.imageSrc}
@@ -52,9 +48,9 @@ export default function Azienda() {
             </dl>
             {content.statsNote ? <p className="mt-3 text-xs text-ink/45">{content.statsNote}</p> : null}
           </div>
-        </div>
+          </div>
 
-        <div className="mx-auto grid max-w-6xl gap-8 px-5 pb-12 md:grid-cols-3 md:px-8 md:pb-20">
+        <div className="mt-12 grid gap-8 md:mt-16 md:grid-cols-3">
           {aboutGallery.map((photo) => (
             <figure key={photo.src}>
               <Placeholder
@@ -70,6 +66,7 @@ export default function Azienda() {
               </figcaption>
             </figure>
           ))}
+        </div>
         </div>
       </section>
 
@@ -90,8 +87,20 @@ export default function Azienda() {
 
       <section className="bg-sand/70">
         <div className="mx-auto max-w-6xl px-5 py-12 md:px-8 md:py-24">
-          <SectionHeader kicker={copy.mission.kicker} title={copy.mission.title} />
-          <p className="mt-8 max-w-3xl text-lg leading-relaxed text-ink/70">{copy.mission.text}</p>
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <SectionHeader kicker={copy.mission.kicker} title={copy.mission.title} />
+              <p className="mt-8 text-lg leading-relaxed text-ink/70">{copy.mission.text}</p>
+            </div>
+            <Placeholder
+              label={copy.mission.imageAlt}
+              src={copy.mission.imageSrc}
+              alt={copy.mission.imageAlt}
+              ratio="4 / 5"
+              className="group"
+              imageClassName="object-[center_40%]"
+            />
+          </div>
         </div>
       </section>
 

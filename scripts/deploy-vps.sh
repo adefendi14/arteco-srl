@@ -84,5 +84,6 @@ REMOTE
 
 echo ""
 echo "Deploy ok"
+echo "  HTTP:  http://${PUBLIC_IP}:${APP_PORT}/"
 echo "  HTTPS: https://${DOMAIN}/"
-echo "  IP:    ${PUBLIC_IP} (SNI host ${DOMAIN})"
+echo "  Nota:  Altobergante resta su :3005; Arteco su :${APP_PORT}"

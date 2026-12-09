@@ -9,4 +9,5 @@ services:
     container_name: arteco-web
     restart: unless-stopped
     ports:
-      - "127.0.0.1:3004:80"
+      # Pubblico su IP:3004 (Altobergante è su :3005)
+      - "3004:80"

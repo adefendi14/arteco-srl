@@ -13,6 +13,7 @@ export default function ProductCard({ product }) {
         alt={copy.name}
         ratio="5 / 4"
         rounded="rounded-none"
+        imageClassName={product.imageClassName}
       />
       <div className="flex flex-1 flex-col p-4 sm:p-5">
         <h3 className="text-xl font-semibold leading-snug text-ink">{copy.name}</h3>
@@ -28,9 +29,8 @@ export default function ProductCard({ product }) {
               </div>
             ) : null}
             {product.norm ? (
-              <div>
-                <dt className="font-semibold uppercase tracking-[0.12em]">Normativa</dt>
-                <dd className="mt-0.5 text-ink/75">{product.norm}</dd>
+              <div className={product.material ? 'self-end' : ''}>
+                <dd className="text-ink/75">{product.norm}</dd>
               </div>
             ) : null}
           </dl>

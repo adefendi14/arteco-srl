@@ -28,7 +28,7 @@ export default function Hero() {
   const imageScale = 1 + scrollProgress * 0.08
 
   return (
-    <section ref={sectionRef} className="relative h-[calc(100svh-3.5rem)] min-h-[24rem] overflow-hidden md:h-[calc(100svh-4.75rem)] md:min-h-[28rem]">
+    <section ref={sectionRef} className="relative h-[calc(50svh-1.75rem)] min-h-[16rem] overflow-hidden md:h-[calc(50svh-2.375rem)] md:min-h-[20rem]">
       <div
         className="absolute inset-0 will-change-transform"
         style={{ transform: `scale(${imageScale})` }}
@@ -42,7 +42,7 @@ export default function Hero() {
             <img
               src={content.imageSrc}
               alt={content.imageAlt}
-              className="h-full w-full object-cover object-[center_35%]"
+              className="h-full w-full object-cover object-[center_52%]"
               fetchPriority="high"
             />
           ) : (
@@ -67,7 +67,7 @@ export default function Hero() {
       </div>
 
       <div
-        className="relative z-10 flex h-full flex-col justify-end px-4 pb-12 pt-20 sm:px-5 sm:pb-16 sm:pt-28 md:px-8 md:pb-24"
+        className="relative z-10 flex h-full flex-col justify-end px-4 pb-8 pt-12 sm:px-5 sm:pb-10 sm:pt-16 md:px-8 md:pb-12"
         style={{ opacity: contentOpacity }}
       >
         <div className="mx-auto w-full max-w-6xl">

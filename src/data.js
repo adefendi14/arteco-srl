@@ -338,7 +338,7 @@ export const products = [
     material: '',
     norm: '',
     tags: [],
-    image: '',
+    image: 'images/products/raccordi-ghisa.jpg',
   },
   {
     id: 'valvola-sfera',
@@ -379,6 +379,7 @@ export const products = [
     norm: 'Su specifica',
     tags: [],
     image: 'images/products/valvola-slide.jpg',
+    imageClassName: 'scale-[1.65] object-[center_58%] group-hover:scale-[1.7]',
   },
   {
     id: 'valvola-gate',
@@ -762,7 +763,7 @@ export const copy = {
     lead: 'Fornitura di valvole e componenti piping in acciaio inox, carbonio e leghe speciali. Pacchetti su distinta, magazzino e service di revisione valvole di sicurezza.',
     ctaProducts: 'Esplora prodotti',
     ctaQuote: 'Richiedi informazioni',
-    imageAlt: 'Valvole e piping su impianto industriale',
+    imageAlt: 'Officina Arteco con magazzino, carrello elevatore e componenti piping',
     imageSrc: asset('images/hero.jpg'),
   },
   about: {
@@ -775,7 +776,7 @@ export const copy = {
       '. Nel corso degli anni Arteco si è fatta apprezzare per professionalità, qualità, affidabilità e tempestività.',
     p3: 'Nata nei settori oil & gas, chimico e ingegneria, Arteco è oggi partner anche per poli farmaceutici, petrolchimici ed energetici. Accanto alla commercializzazione, è consolidata l’attività di service valvole: revisione, taratura e collaudo delle valvole di sicurezza.',
     statsNote: '',
-    imageAlt: 'Magazzino con tubi, flange e componenti piping a stock',
+    imageAlt: 'Scaffalature con tubi, valvole e raccordi in magazzino',
     imageSrc: asset('images/about.jpg'),
   },
   homeAbout: {
@@ -824,6 +825,8 @@ export const copy = {
     kicker: 'Mission',
     title: 'Il ruolo che copriamo',
     text: 'Rendere prevedibile l’approvvigionamento di componenti critici, con tracciabilità e supporto tecnico tra produttore, magazzino e impianto.',
+    imageAlt: 'Officina Arteco con banchi di lavoro, presse e mezzanino magazzino',
+    imageSrc: asset('images/mission.jpg'),
   },
   values: {
     kicker: 'Valori',

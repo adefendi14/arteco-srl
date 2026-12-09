@@ -5,6 +5,7 @@ export default function Placeholder({
   ratio = '4 / 3',
   className = '',
   rounded = 'rounded-2xl',
+  imageClassName = '',
 }) {
   if (src) {
     return (
@@ -15,7 +16,7 @@ export default function Placeholder({
         <img
           src={src}
           alt={alt || label}
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+          className={`h-full w-full object-cover transition-transform duration-500 ${imageClassName || 'group-hover:scale-[1.03]'}`}
         />
       </div>
     )
